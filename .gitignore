@@ -1,0 +1,25 @@
+# IDE
+.vscode/
+.idea/
+
+# Build files
+target/
+build/
+out/
+
+# OS files
+.DS_Store
+
+# Logs & reports
+logs/
+reports/
+test-output/
+screenshots/
+allure-results/
+
+# Secrets
+config.properties
+.env
+
+# Maven
+.m2/
